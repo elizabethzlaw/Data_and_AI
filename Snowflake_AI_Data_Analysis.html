@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ML_demo</title>
+  <title>Snowflake AI for ML and Data Analysis</title>
   <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
   <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
   <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
@@ -1803,11 +1803,16 @@ R²                  0.8895          0.9015              RF
 <span class="tok-variableName tok-functionName">print</span><span class="tok-punctuation">(</span><span class="tok-string2">f&quot;Algorithm: </span><span class="tok-punctuation">{</span><span class="tok-variableName">best_model_name</span><span class="tok-punctuation">}</span><span class="tok-string2">&quot;</span><span class="tok-punctuation">)</span>
 <span class="tok-variableName tok-functionName">print</span><span class="tok-punctuation">(</span><span class="tok-string2">f&quot;Target platform: WAREHOUSE&quot;</span><span class="tok-punctuation">)</span>
 <span class="tok-variableName tok-functionName">print</span><span class="tok-punctuation">(</span><span class="tok-string2">f&quot;Metrics: </span><span class="tok-punctuation">{</span><span class="tok-variableName">best_metrics</span><span class="tok-punctuation">}</span><span class="tok-string2">&quot;</span><span class="tok-punctuation">)</span></code></pre></div></div>
-  <div class="cell-outputs"><pre class="output-text">Logging model:   0%|          | 0/6 [00:00&lt;?, ?it/s]</pre>
-<pre class="output-text">Logging model: validating model and dependencies...:   0%|          | 0/6 [00:00&lt;?, ?it/s]</pre>
-<pre class="output-text">Logging model: packaging model...:  17%|█▋        | 1/6 [00:04&lt;00:22,  4.44s/it]          </pre>
-<pre class="output-text">Logging model: packaging model...:  33%|███▎      | 2/6 [00:04&lt;00:08,  2.22s/it]</pre>
-<pre class="output-text">Logging model: creating model manifest...:  33%|███▎      | 2/6 [00:04&lt;00:08,  2.22s/it]</pre>
+  <div class="cell-outputs"><pre class="output-text">
+Logging model:   0%|          | 0/6 [00:00&lt;?, ?it/s]</pre>
+<pre class="output-text">
+Logging model: validating model and dependencies...:   0%|          | 0/6 [00:00&lt;?, ?it/s]</pre>
+<pre class="output-text">
+Logging model: packaging model...:  17%|█▋        | 1/6 [00:04&lt;00:22,  4.44s/it]          </pre>
+<pre class="output-text">
+Logging model: packaging model...:  33%|███▎      | 2/6 [00:04&lt;00:08,  2.22s/it]</pre>
+<pre class="output-text">
+Logging model: creating model manifest...:  33%|███▎      | 2/6 [00:04&lt;00:08,  2.22s/it]</pre>
 <pre class="output-text output-stderr">/opt/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/site-packages/snowflake/ml/registry/_manager/model_parameter_reconciler.py:84: UserWarning: `relax_version` is not set and therefore defaulted to True. Dependency version constraints relaxed from ==x.y.z to &gt;=x.y, &lt;(x+1). To use specific dependency versions for compatibility, reproducibility, etc., set `options={&#x27;relax_version&#x27;: False}` when logging the model.
   reconciled_options = self._reconcile_relax_version(
 </pre>
@@ -1816,14 +1821,22 @@ R²                  0.8895          0.9015              RF
 /opt/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/site-packages/snowflake/ml/model/model_signature.py:74: UserWarning: The sample input has 400 rows. Using the first 100 rows to define the inputs and outputs of the model and the data types of each. Use `signatures` parameter to specify model inputs and outputs manually if the automatic inference is not correct.
   warnings.warn(
 </pre>
-<pre class="output-text">Logging model: uploading model files...:  50%|█████     | 3/6 [00:07&lt;00:06,  2.22s/it]  </pre>
-<pre class="output-text">Logging model: uploading model files...:  67%|██████▋   | 4/6 [00:07&lt;00:03,  1.73s/it]</pre>
-<pre class="output-text">Logging model: creating model object in Snowflake...:  67%|██████▋   | 4/6 [00:07&lt;00:03,  1.73s/it]</pre>
-<pre class="output-text">Logging model: setting model metadata...:  83%|████████▎ | 5/6 [00:24&lt;00:01,  1.73s/it]            </pre>
-<pre class="output-text">Logging model: setting model metadata...: 100%|██████████| 6/6 [00:24&lt;00:00,  4.97s/it]</pre>
-<pre class="output-text">Logging model: model logged successfully!: 100%|██████████| 6/6 [00:26&lt;00:00,  4.97s/it]</pre>
-<pre class="output-text">Model logged successfully.: 100%|██████████| 6/6 [00:26&lt;00:00,  4.97s/it]               </pre>
-<pre class="output-text">Model logged successfully.: 100%|██████████| 6/6 [00:26&lt;00:00,  4.45s/it]</pre>
+<pre class="output-text">
+Logging model: uploading model files...:  50%|█████     | 3/6 [00:07&lt;00:06,  2.22s/it]  </pre>
+<pre class="output-text">
+Logging model: uploading model files...:  67%|██████▋   | 4/6 [00:07&lt;00:03,  1.73s/it]</pre>
+<pre class="output-text">
+Logging model: creating model object in Snowflake...:  67%|██████▋   | 4/6 [00:07&lt;00:03,  1.73s/it]</pre>
+<pre class="output-text">
+Logging model: setting model metadata...:  83%|████████▎ | 5/6 [00:24&lt;00:01,  1.73s/it]            </pre>
+<pre class="output-text">
+Logging model: setting model metadata...: 100%|██████████| 6/6 [00:24&lt;00:00,  4.97s/it]</pre>
+<pre class="output-text">
+Logging model: model logged successfully!: 100%|██████████| 6/6 [00:26&lt;00:00,  4.97s/it]</pre>
+<pre class="output-text">
+Model logged successfully.: 100%|██████████| 6/6 [00:26&lt;00:00,  4.97s/it]               </pre>
+<pre class="output-text">
+Model logged successfully.: 100%|██████████| 6/6 [00:26&lt;00:00,  4.45s/it]</pre>
 <pre class="output-text">
 Model registered: COCO_DB.COCO_SCHEMA.LTV_90DAY_SPEND_PREDICTOR (version V2)
 Algorithm: Random Forest
